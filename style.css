@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@700;900&display=swap');
+
+body { 
+    font-family: 'Tajawal', sans-serif; 
+    background: #f0f9ff; 
+    margin: 0; 
+    direction: rtl;
+    user-select: none;
+}
+
+.level-btn { 
+    padding: 2.5rem 1.5rem; border-radius: 2.5rem; border-bottom: 12px solid; 
+    font-size: 2.2rem; font-weight: 900; transition: 0.2s; cursor: pointer; 
+}
+.level-btn:active { transform: translateY(6px); border-bottom-width: 4px; }
+
+.drop-slot { 
+    width: 85px; height: 95px; border: 4px dashed #cbd5e1; border-radius: 20px; 
+    display: flex; align-items: center; justify-content: center; 
+    font-size: 2.2rem; background: white; transition: 0.2s; cursor: pointer;
+}
+/* إطار ثابت للحقل النشط */
+.drop-slot.active-slot { border: 5px solid #3b82f6 !important; background: #eff6ff; box-shadow: 0 0 15px rgba(59,130,246,0.3); }
+
+.letter-tile { 
+    width: 50px; height: 50px; background: #2563eb; color: white; 
+    border-radius: 10px; display: flex; align-items: center; justify-content: center; 
+    font-size: 1.6rem; cursor: pointer; box-shadow: 0 4px 0 #1e3a8a; margin: 3px; border: none;
+}
+.letter-tile:active { transform: translateY(2px); box-shadow: none; }
+
+.btn-control {
+    padding: 1rem 2.5rem; border-radius: 2rem; font-size: 1.8rem; font-weight: 900;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.1); transition: 0.1s; cursor: pointer;
+}
+.btn-control:active { transform: translateY(3px); box-shadow: none; }
